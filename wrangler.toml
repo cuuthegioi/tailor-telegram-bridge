@@ -7,6 +7,9 @@ workers_dev = true
 [observability]
 enabled = true
 
+[ai]
+binding = "AI"
+
 # Secrets (set with `npx wrangler secret put <NAME>`, never commit them):
 #   OPENAI_API_KEY
 #   TELEGRAM_BOT_TOKEN
